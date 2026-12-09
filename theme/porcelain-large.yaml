@@ -31,10 +31,10 @@ colorOverrides:
   cardForeground: "#111111"
   popover: "#ffffff"
   popoverForeground: "#111111"
-  destructive: "#262626"
+  destructive: "#b42318"
   destructiveForeground: "#ffffff"
-  success: "#262626"
-  warning: "#737373"
+  success: "#1e7a46"
+  warning: "#a15c07"
 
 typography:
   fontSans: "system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
@@ -85,6 +85,12 @@ customCSS: |
   #root *::before,
   #root *::after {
     box-shadow: none !important;
+  }
+
+  /* Box-shadow focus rings are removed above, so draw keyboard focus with an outline. */
+  #root :where(a, button, [role="button"], [role="switch"], [role="option"], [role="tab"], [role="menuitem"], input, textarea, select, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 2px solid var(--porcelain-text) !important;
+    outline-offset: 2px !important;
   }
 
   #root,
