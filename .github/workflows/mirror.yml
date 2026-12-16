@@ -2,8 +2,12 @@ name: Mirror to Codeberg
 
 on:
   push:
-    branches: ["**"]
+    branches: ["main"]
     tags: ["**"]
+  # Dependabot updates merge via GITHUB_TOKEN, so main may not emit a push run.
+  # Catch up once after the weekly dependency window using the trusted default branch.
+  schedule:
+    - cron: "17 1 * * 3"
   workflow_dispatch:
 
 permissions:
