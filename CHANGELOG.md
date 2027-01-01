@@ -11,6 +11,10 @@ All notable changes to this theme are documented here.
 - Made the navigation icon and switch thumbs visible on the light canvas.
 - Disabled the default filler image layer that produced an opaque circular artifact in light mode.
 
+### Fixed
+- Restored a visible keyboard focus outline. The theme strips every box-shadow, which also removed Hermes' focus rings.
+- Gave destructive, success and warning their own colors. Destructive and success were the same dark gray as primary actions, and warning was close to muted text.
+
 ### Removed
 - Removed obsolete demo wording and unused plugin slot UI.
 
